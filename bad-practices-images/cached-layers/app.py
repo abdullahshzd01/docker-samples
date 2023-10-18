@@ -1,5 +1,6 @@
 # app.py
 
+import utils.session
 import http.server
 import socketserver
 
